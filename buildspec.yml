@@ -1,0 +1,15 @@
+version: 0.2
+ 
+phases:
+  install:
+    commands:
+      - echo "Nothing to install"
+  build:
+    commands:
+      - echo "Building application..."
+      - chmod +x hello.sh
+      - ./hello.sh
+artifacts:
+  files:
+    - appspec.yml
+    - hello.sh
