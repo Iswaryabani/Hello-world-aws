@@ -3,6 +3,7 @@ os: linux
 files:
   - source: hello.sh
     destination: /home/ec2-user/Hello-world-aws
+    overwrite: true
 hooks:
   AfterInstall:
     - location: hello.sh
